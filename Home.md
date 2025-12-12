@@ -8,8 +8,9 @@ The mod is currently version v0.9. For news about current and past updates, to m
 # Main Navigation
 | **Super Awesome Expansion** version 0.9 (Released: 9th December 2025) |
 | ------------- |
+| **Combat:** Combat Areas • Dungeons • Equipment • Item Synergies • Monsters • Slayer Areas • Special Areas • World Bosses |
 | **Skills:** Agility • Archaeology • Astrology • Attack • Cartography • Cooking • Crafting • Defence • Farming • Fletching • Firemaking • Fishing • Herblore • Hitpoints • Magic • Mining • Prayer • Ranged • Runecrafting • Slayer • Smithing • Strength • Summoning • Thieving • Township • Woodcutting   |
-| **Other:** Combat Areas • Dungeons • Equipment • Items • Item Synergies • Item Upgrades • Monsters • Pets • Shop • Slayer Areas • Special Areas • World Bosses |
+| **Other:**  Items • Item Upgrades • Pets • Shop |
 
 # Contributing and Feedback
 If you want to help with my wiki, please create a GitHub account and submit change requests as needed.
