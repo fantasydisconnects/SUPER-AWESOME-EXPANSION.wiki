@@ -8,7 +8,7 @@ The mod is currently version v0.9. For news about current and past updates, to m
 # Main Navigation
 | **Super Awesome Expansion** version 0.9 (Released: 9th December 2025) |
 | ------------- |
-| **Skills:** Agility • Archaeology • Astrology • Attack • Cartography • Crafting • Defence • Farming • Fletching • Hitpoints • Firemaking • Fishing • Cooking • Herblore • Magic • Mining • Prayer • Ranged • Runecrafting • Slayer • Smithing • Strength • Summoning • Thieving • Township • Woodcutting   |
+| **Skills:** Agility • Archaeology • Astrology • Attack • Cartography • Cooking • Crafting • Defence • Farming • Fletching • Firemaking • Fishing • Herblore • Hitpoints • Magic • Mining • Prayer • Ranged • Runecrafting • Slayer • Smithing • Strength • Summoning • Thieving • Township • Woodcutting   |
 | **Other:** Areas • Items • Monsters • Pets • Shop |
 
 # Contributing and Feedback
