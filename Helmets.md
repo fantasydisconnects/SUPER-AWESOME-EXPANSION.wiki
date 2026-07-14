@@ -14,17 +14,17 @@
       <th rowspan="2">Equip Req</th>
     </tr>
     <tr>
-      <th>Stab</th>
-      <th>Slash</th>
-      <th>Block</th>
-      <th>Ranged</th>
-      <th>Magic</th>
-      <th>Melee</th>
-      <th>Ranged</th>
-      <th>Magic</th>
-      <th>Melee</th>
-      <th>Ranged</th>
-      <th>Magic</th>
+      <th>🗡️</th>
+      <th>💪</th>
+      <th>🛡️</th>
+      <th>🏹</th>
+      <th>🧙</th>
+      <th>💪</th>
+      <th>🏹</th>
+      <th>🧙</th>
+      <th>💪</th>
+      <th>🏹</th>
+      <th>🧙</th>
     </tr>
   </thead>
   <tbody>
