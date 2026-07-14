@@ -41,7 +41,7 @@
       <td>21</td>
       <td>22</td>
       <td>-1</td>
-      <td>3% / 0</td>
+      <td>3% </td>
       <td>🛡️ 40</td>
     </tr>
     <tr id="barbarian-archer-helm">
@@ -58,7 +58,7 @@
       <td>4</td>
       <td>8</td>
       <td>10</td>
-      <td>0% / 0</td>
+      <td>0% </td>
       <td>🛡️ 45</td>
     </tr>
     <tr id="barbarian-berserker-helm">
@@ -76,7 +76,7 @@
       <td>12</td>
       <td>14</td>
       <td>-12</td>
-      <td>0% / 0</td>
+      <td>0% </td>
       <td>🛡️ 45</td>
     </tr>
     <tr id="barbarian-warrior-helm">
@@ -93,7 +93,7 @@
       <td>28</td>
       <td>24</td>
       <td>-8</td>
-      <td>5% / 0</td>
+      <td>5% </td>
       <td>🛡️ 45</td>
     </tr>
     <tr id="dharoks-helm">
@@ -109,7 +109,7 @@
       <td>53</td>
       <td>56</td>
       <td>-1</td>
-      <td>6% / 0</td>
+      <td>6% </td>
       <td>🛡️ 70</td>
     </tr>
     <tr id="guthans-helm">
@@ -125,7 +125,7 @@
       <td>64</td>
       <td>68</td>
       <td>-1</td>
-      <td>6% / 0</td>
+      <td>6% </td>
       <td>🛡️ 70</td>
     </tr>
     <tr id="linzas-helm">
@@ -157,7 +157,7 @@
       <td>50</td>
       <td>75</td>
       <td>10</td>
-      <td>5% / 0</td>
+      <td>5% </td>
       <td>🛡️ 75<br>💖 75</td>
     </tr>
     <tr id="silver-helmet">
@@ -173,7 +173,7 @@
       <td>35</td>
       <td>35</td>
       <td>-1</td>
-      <td>0% / 0</td>
+      <td>0% </td>
       <td>🛡️ 50</td>
     </tr>
     <tr id="(g)-silver-helmet">
@@ -189,7 +189,7 @@
       <td>43</td>
       <td>39</td>
       <td>-1</td>
-      <td>5% / 0</td>
+      <td>5% </td>
       <td>🛡️ 50</td>
     </tr>
     <tr id="(s)-silver-helmet">
@@ -205,7 +205,7 @@
       <td>43</td>
       <td>39</td>
       <td>-1</td>
-      <td>0% / 0</td>
+      <td>0% </td>
       <td>🛡️ 50</td>
     </tr>
     <tr id="torags-helm">
@@ -221,7 +221,7 @@
       <td>58</td>
       <td>62</td>
       <td>-1</td>
-      <td>6% / 0</td>
+      <td>6% </td>
       <td>🛡️ 70</td>
     </tr>
     <tr>
@@ -237,7 +237,7 @@
       <td>58</td>
       <td>56</td>
       <td>0</td>
-      <td>6% / 0</td>
+      <td>6% </td>
       <td>🛡️ 70</td>
     </tr>
   </tbody>
@@ -282,7 +282,7 @@
       <td>6</td>
       <td>40</td>
       <td>26</td>
-      <td>0% / 0</td>
+      <td>0% </td>
       <td>🏹 80</td>
     </tr>
     <tr id="ancient-d-hide-cowl-(u)">
@@ -299,7 +299,7 @@
       <td>8</td>
       <td>49</td>
       <td>32</td>
-      <td>6% / 0</td>
+      <td>6% </td>
       <td>🏹 80</td>
     </tr>
     <tr id="black-d-hide-cowl">
@@ -315,7 +315,7 @@
       <td>6</td>
       <td>37</td>
       <td>28</td>
-      <td>0% / 0</td>
+      <td>0% </td>
       <td>🏹 70</td>
     </tr>
     <tr id="black-d-hide-cowl-(u)">
@@ -332,7 +332,7 @@
       <td>4</td>
       <td>33</td>
       <td>35</td>
-      <td>5% / 0</td>
+      <td>5% </td>
       <td>🏹 70</td>
     </tr>
     <tr id="blue-dhide-cowl">
@@ -348,7 +348,7 @@
       <td>2</td>
       <td>16</td>
       <td>19</td>
-      <td>0% / 0</td>
+      <td>0% </td>
       <td>🏹 50</td>
     </tr>
     <tr>
@@ -364,7 +364,7 @@
       <td>2</td>
       <td>21</td>
       <td>23</td>
-      <td>3% / 0</td>
+      <td>3% </td>
       <td>🏹 50</td>
     </tr>
     <tr>
@@ -380,7 +380,7 @@
       <td>2</td>
       <td>9</td>
       <td>11</td>
-      <td>0% / 0</td>
+      <td>0% </td>
       <td>🏹 40</td>
     </tr>
     <tr>
@@ -397,7 +397,7 @@
       <td>2</td>
       <td>13</td>
       <td>15</td>
-      <td>2% / 0</td>
+      <td>2% </td>
       <td>🏹 40</td>
     </tr>
     <tr>
@@ -413,7 +413,7 @@
       <td>4</td>
       <td>36</td>
       <td>45</td>
-      <td>5% / 0</td>
+      <td>5% </td>
       <td>🛡️ 70, 🏹 70</td>
     </tr>
     <tr>
@@ -429,7 +429,7 @@
       <td>2</td>
       <td>24</td>
       <td>26</td>
-      <td>0% / 0</td>
+      <td>0% </td>
       <td>🏹 60</td>
     </tr>
     <tr>
@@ -445,7 +445,7 @@
       <td>3</td>
       <td>28</td>
       <td>30</td>
-      <td>4% / 0</td>
+      <td>4% </td>
       <td>🏹 60</td>
     </tr>
     <tr>
@@ -461,7 +461,7 @@
       <td>10</td>
       <td>50</td>
       <td>75</td>
-      <td>5% / 0</td>
+      <td>5% </td>
       <td>🛡️ 75, 🏹 75</td>
     </tr>
   </tbody>
@@ -506,7 +506,7 @@
       <td>16</td>
       <td>0</td>
       <td>6</td>
-      <td>4% / 0</td>
+      <td>4% </td>
       <td>🧙 70, 🛡️ 70</td>
     </tr>
     <tr id="air-elementalist-hat">
@@ -522,7 +522,7 @@
       <td>0</td>
       <td>0</td>
       <td>10</td>
-      <td>6% / 0</td>
+      <td>6% </td>
       <td>🧙 80</td>
     </tr>
 
@@ -540,7 +540,7 @@
       <td>0</td>
       <td>0</td>
       <td>10</td>
-      <td>6% / 0</td>
+      <td>6% </td>
       <td>🧙 80</td>
     </tr>
     <tr id="fire-elementalist-hat">
@@ -557,7 +557,7 @@
       <td>0</td>
       <td>0</td>
       <td>10</td>
-      <td>6% / 0</td>
+      <td>6% </td>
       <td>🧙 80</td>
     </tr>
     <tr>
@@ -574,7 +574,7 @@
       <td>30</td>
       <td>3</td>
       <td>11</td>
-      <td>8% / 0</td>
+      <td>8% </td>
       <td>🧙 85</td>
     </tr>
     <tr id="pure-elementalist-hat">
@@ -591,7 +591,7 @@
       <td>0</td>
       <td>0</td>
       <td>11</td>
-      <td>7% / 0</td>
+      <td>7% </td>
       <td>🧙 82</td>
     </tr>
     <tr>
@@ -607,7 +607,7 @@
       <td>75</td>
       <td>10</td>
       <td>50</td>
-      <td>5% / 0</td>
+      <td>5% </td>
       <td>🛡️ 75, 🧙 75</td>
     </tr>
     <tr id="water-elementalist-hat">
@@ -624,7 +624,7 @@
       <td>0</td>
       <td>0</td>
       <td>10</td>
-      <td>6% / 0</td>
+      <td>6% </td>
       <td>🧙 80</td>
     </tr>
   </tbody>
@@ -669,7 +669,7 @@
       <td>0</td>
       <td>0</td>
       <td>0</td>
-      <td>0% / 0</td>
+      <td>0% </td>
       <td></td>
     </tr>
     <tr id="slayer-summoner-mask-basic">
@@ -686,7 +686,7 @@
       <td>0</td>
       <td>0</td>
       <td>0</td>
-      <td>1% / 0</td>
+      <td>1% </td>
       <td>☠️ 1</td>
     </tr>
 
@@ -704,7 +704,7 @@
       <td>0</td>
       <td>0</td>
       <td>0</td>
-      <td>4% / 0</td>
+      <td>4% </td>
       <td>🐺 60, ☠️ 60</td>
     </tr>
     <tr id="slayer-summoner-mask-master">
@@ -721,7 +721,7 @@
       <td>0</td>
       <td>0</td>
       <td>0</td>
-      <td>6% / 0</td>
+      <td>6% </td>
       <td>🐺 80, ☠️ 80</td>
     </tr>
     <tr id="slayer-summoner-mask-strong">
@@ -738,7 +738,7 @@
       <td>0</td>
       <td>0</td>
       <td>0</td>
-      <td>2% / 0</td>
+      <td>2% </td>
       <td>🐺 30, ☠️ 30</td>
     </tr>
   </tbody>
