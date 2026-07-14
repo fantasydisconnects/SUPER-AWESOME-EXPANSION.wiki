@@ -10,7 +10,7 @@
       <th colspan="5">Attack Bonus</th>
       <th colspan="3">Strength Bonus</th>
       <th colspan="3">Defence Bonus</th>
-      <th rowspan="2">DR/AR</th>
+      <th rowspan="2">DR</th>
       <th rowspan="2">Equip Req</th>
     </tr>
     <tr>
@@ -41,7 +41,7 @@
       <td>75</td>
       <td>89</td>
       <td>-1</td>
-      <td>7 / 0</td>
+      <td>7%</td>
       <td>Defence 80</td>
     </tr>
   </tbody>
