@@ -42,7 +42,7 @@
       <td>89</td>
       <td>-1</td>
       <td>7%</td>
-      <td>Defence 80</td>
+      <td>🛡️ 80</td>
     </tr>
 <tr>
       <td><a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Magmatic-Helm">Magmatic Helm</a></td>
