@@ -60,6 +60,54 @@
       <td>5% / 0</td>
       <td>🛡️ 75<br>💖 75</td>
     </tr>
+<tr>
+  <td><a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Tanzanite-Helm">Tanzanite Helm</a></td>
+  <td>-5</td>
+  <td>-5</td>
+  <td>-5</td>
+  <td>-10</td>
+  <td>5</td>
+  <td>0</td>
+  <td>0</td>
+  <td>10</td>
+  <td>75</td>
+  <td>10</td>
+  <td>50</td>
+  <td>5% / 0</td>
+  <td>🛡️ 75, 🧙 75</td>
+</tr>
+<tr>
+  <td><a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Serpentine-Helm">Serpentine Helm</a></td>
+  <td>-10</td>
+  <td>-10</td>
+  <td>-10</td>
+  <td>10</td>
+  <td>-5</td>
+  <td>0</td>
+  <td>10</td>
+  <td>0</td>
+  <td>10</td>
+  <td>50</td>
+  <td>75</td>
+  <td>5% / 0</td>
+  <td>🛡️ 75, 🏹 75</td>
+</tr>
+<tr>
+  <td><a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Ahrim's-Hood">Ahrim's Hood</a></td>
+  <td>0</td>
+  <td>0</td>
+  <td>0</td>
+  <td>0</td>
+  <td>6</td>
+  <td>0</td>
+  <td>0</td>
+  <td>0</td>
+  <td>16</td>
+  <td>0</td>
+  <td>6</td>
+  <td>4% / 0</td>
+  <td>🧙 70, 🛡️ 70</td>
+</tr>
   </tbody>
 </table>
 
