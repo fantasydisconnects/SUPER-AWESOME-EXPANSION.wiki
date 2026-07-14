@@ -1,3 +1,4 @@
+# Armour Stats
 <table>
   <thead>
     <tr>
@@ -56,6 +57,7 @@
   </tbody>
 </table>
 
+# Details
 <table>
   <thead>
     <tr>
@@ -79,6 +81,10 @@
       <td>Armour</td>
     </tr>
     <tr>
+      <td><strong>Combat Effects:</strong></td>
+      <td>When equipped with any Throwing Weapon: +5% Ranged Crit Chance and +10% Ranged Accuracy Rating</td>
+    </tr>
+    <tr>
       <td><strong>Equipment Slot:</strong></td>
       <td><a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Helmets">Helmet</a></td>
     </tr>
@@ -87,7 +93,7 @@
       <td>
         <ul>
           <li><a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Raid-Spoils">Raid Spoils</a></li>
-          <li>Barbarian Bowyer</li>
+          <li><a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Barbarian-Bowyer">Barbarian Bowyer</a></li>
         </ul>
       </td>
     </tr>
