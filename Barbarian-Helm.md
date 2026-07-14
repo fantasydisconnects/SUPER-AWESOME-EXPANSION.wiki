@@ -1,3 +1,4 @@
+# Armour Stats
 <table>
   <thead>
     <tr>
@@ -52,6 +53,56 @@
       <td>0%</td>
       <td></td>
       <td></td>
+    </tr>
+  </tbody>
+</table>
+
+# Details
+<table>
+  <thead>
+    <tr>
+      <th colspan="2">Barbarian Helm</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="2" align="center">No Description</td>
+    </tr>
+    <tr>
+      <td><strong>Item ID:</strong></td>
+      <td>expandedAreas:Barbarian_Helm</td>
+    </tr>
+    <tr>
+      <td><strong>Category:</strong></td>
+      <td>Combat</td>
+    </tr>
+    <tr>
+      <td><strong>Type:</strong></td>
+      <td>Armour</td>
+    </tr>
+    <tr>
+      <td><strong>Equipment Slot:</strong></td>
+      <td><a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Helmets">Helmet</a></td>
+    </tr>
+    <tr>
+      <td><strong>Item Sources:</strong></td>
+      <td>
+        <ul>
+          <li><a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Raid-Spoils">Raid Spoils</a></li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Item Uses:</strong></td>
+      <td>
+        <ul>
+          <li>Combat</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Part of 100% Completion:</strong></td>
+      <td>Yes</td>
     </tr>
   </tbody>
 </table>
