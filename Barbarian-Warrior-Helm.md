@@ -1,3 +1,4 @@
+# Armour Stats
 <table>
   <thead>
     <tr>
@@ -56,6 +57,7 @@
   </tbody>
 </table>
 
+# Details
 <table>
   <thead>
     <tr>
@@ -79,6 +81,10 @@
       <td>Armour</td>
     </tr>
     <tr>
+      <td><strong>Combat Effects:</strong></td>
+      <td>When equipped with <a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Barbarian-Longblade">Barbarian Longblade</a>: +50% Melee Accuracy Rating</td>
+    </tr>
+    <tr>
       <td><strong>Equipment Slot:</strong></td>
       <td><a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Helmets">Helmet</a></td>
     </tr>
@@ -87,7 +93,7 @@
       <td>
         <ul>
           <li><a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Raid-Spoils">Raid Spoils</a></li>
-          <li>Barbarian Warrior</li>
+          <li><a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Barbarian-Warrior">Barbarian Warrior</a></li>
         </ul>
       </td>
     </tr>
