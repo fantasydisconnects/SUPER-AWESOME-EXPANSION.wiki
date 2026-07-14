@@ -493,7 +493,7 @@
     </tr>
   </thead>
   <tbody>
-    <tr>
+    <tr id="ahrims-hood">
       <td><a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Ahrim's-Hood">Ahrim's Hood</a></td>
       <td>0</td>
       <td>0</td>
@@ -525,7 +525,6 @@
       <td>6% </td>
       <td>🧙 80</td>
     </tr>
-
     <tr id="earth-elementalist-hat">
       <td><a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Earth-Elementalist-Hat">Earth Elementalist Hat</a>
       </td>
@@ -560,7 +559,7 @@
       <td>6% </td>
       <td>🧙 80</td>
     </tr>
-    <tr>
+    <tr id="glacia-god-helmet">
       <td><a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Glacia-God-Helmet-(P)">Glacia God Helmet (P)</a>
       </td>
       <td>0</td>
@@ -594,7 +593,7 @@
       <td>7% </td>
       <td>🧙 82</td>
     </tr>
-    <tr>
+    <tr id="tanzanite-helm">
       <td><a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Tanzanite-Helm">Tanzanite Helm</a></td>
       <td>-5</td>
       <td>-5</td>
@@ -656,7 +655,7 @@
     </tr>
   </thead>
   <tbody>
-    <tr>
+    <tr id="helmet-of-doom">
       <td><a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Helmet-of-DOOM!!!">Helmet of DOOM!!!</a></td>
       <td>0</td>
       <td>0</td>
@@ -689,7 +688,6 @@
       <td>1% </td>
       <td>☠️ 1</td>
     </tr>
-
     <tr id="slayer-summoner-mask-elite">
       <td><a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Slayer-Summoner-Mask-(Elite)">Slayer Summoner Mask
           (Elite)</a></td>
@@ -755,7 +753,7 @@
   </thead>
   <tbody>
     <tr>
-    <tr>
+    <tr id="upg-ancient-d-hide-cowl-u">
       <td>Ancient D-hide Cowl (U)</td>
       <td>1x <a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Ancient-D-hide-Cowl">Ancient D-hide Cowl</a>, 50x
         <a href="https://wiki.melvoridle.com/w/Elder_Dragonhide">Elder Dragonhide</a>
@@ -763,42 +761,43 @@
       <td>+2 Ranged Attack Bonus, +3 Ranged Strength Bonus, +2 Melee Defence Bonus, +9 Ranged Defence Bonus, +6 Magic
         Defence Bonus, +6% DR</td>
     </tr>
-    <tr>
+    <tr id="upg-black-d-hide-cowl-u">
       <td>Black D-hide Cowl (U)</td>
       <td>1x <a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Black-D-hide-Cowl">Black D-hide Cowl</a>, 50x <a
           href="https://wiki.melvoridle.com/w/Black_Dragonhide">Black Dragonhide</a></td>
       <td>-2 Melee Defence Bonus, -4 Ranged Defence Bonus, +7 Magic Defence Bonus, +5% DR</td>
     </tr>
-    <td>Blue D-hide Cowl (U)</td>
-    <td>1x <a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Blue-D-hide-Cowl">Blue D-hide Cowl</a>, 50x <a
-        href="https://wiki.melvoridle.com/w/Blue_Dragonhide">Blue Dragonhide</a></td>
-    <td>+1 Ranged Attack Bonus, +5 Ranged Defence Bonus, +4 Magic Defence Bonus, +3% DR</td>
+    <tr id="upg-blue-d-hide-cowl-u">
+      <td>Blue D-hide Cowl (U)</td>
+      <td>1x <a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Blue-D-hide-Cowl">Blue D-hide Cowl</a>, 50x <a
+          href="https://wiki.melvoridle.com/w/Blue_Dragonhide">Blue Dragonhide</a></td>
+      <td>+1 Ranged Attack Bonus, +5 Ranged Defence Bonus, +4 Magic Defence Bonus, +3% DR</td>
     </tr>
-    <tr>
+    <tr id="upg-glacia-god-helmet-p">
       <td>Glacia God Helmet (P)</td>
       <td>1x <a href="https://wiki.melvoridle.com/w/Glacia_God_Helmet">Glacia God Helmet</a>, 25x <a
           href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Pureform-Rune">Pureform Rune</a></td>
       <td>+24 Melee Defence Bonus</td>
     </tr>
-    <tr>
+    <tr id="upg-green-d-hide-cowl-u">
       <td>Green D-hide Cowl (U)</td>
       <td>1x <a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Green-D-hide-Cowl">Green D-hide Cowl</a>, 50x <a
           href="https://wiki.melvoridle.com/w/Green_Dragonhide">Green Dragonhide</a></td>
       <td>+1 Ranged Attack Bonus, +4 Ranged Defence Bonus, +4 Magic Defence Bonus, +2% DR</td>
     </tr>
-    <tr>
+    <tr id="upg-red-d-hide-cowl-u">
       <td>Red D-hide Cowl (U)</td>
       <td>1x <a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Red-D-hide-Cowl">Red D-hide Cowl</a>, 50x <a
           href="https://wiki.melvoridle.com/w/Red_Dragonhide">Red Dragonhide</a></td>
       <td>+1 Ranged Attack Bonus, +1 Melee Defence Bonus, +4 Ranged Defence Bonus, +4 Magic Defence Bonus, +4% DR</td>
     </tr>
-    <tr>
+    <tr id="upg-s-silver-helmet">
       <td>(S) Silver Helmet</td>
       <td>1x <a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Silver-Helmet">Silver Helmet</a>, 600x <a
           href="https://wiki.melvoridle.com/w/Silver_Bar">Silver Bar</a></td>
       <td>+6 Melee Strength Bonus, +8 Melee Defence Bonus, +4 Ranged Defence Bonus</td>
     </tr>
-    <tr>
+    <tr id="upg-g-silver-helmet">
       <td>(G) Silver Helmet</td>
       <td>1x <a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Silver-Helmet">Silver Helmet</a>, 1125x <a
           href="https://wiki.melvoridle.com/w/Gold_Bar">Gold Bar</a></td>
