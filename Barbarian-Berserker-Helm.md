@@ -1,3 +1,4 @@
+# Armour Stats
 <table>
   <thead>
     <tr>
@@ -56,6 +57,7 @@
   </tbody>
 </table>
 
+# Details
 <table>
   <thead>
     <tr>
@@ -79,6 +81,14 @@
       <td>Armour</td>
     </tr>
     <tr>
+      <td><strong>Modifiers:</strong></td>
+      <td>Passive: While at or below 50% Hitpoints: +10% Melee Max Hit, -10% Attack Interval, +10% Melee Crit Chance, -30% Global Evasion</td>
+    </tr>
+    <tr>
+      <td><strong>Combat Effects:</strong></td>
+      <td>When equipped with <a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Barbarian-Berserker-Axe">Barbarian Berserker Axe</a>: +2% Melee Lifesteal</td>
+    </tr>
+    <tr>
       <td><strong>Equipment Slot:</strong></td>
       <td><a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Helmets">Helmet</a></td>
     </tr>
@@ -87,7 +97,7 @@
       <td>
         <ul>
           <li><a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Raid-Spoils">Raid Spoils</a></li>
-          <li>Barbarian Berserker</li>
+          <li><a href="/fantasydisconnects/SUPER-AWESOME-EXPANSION/wiki/Barbarian-Berserker">Barbarian Berserker</a></li>
         </ul>
       </td>
     </tr>
