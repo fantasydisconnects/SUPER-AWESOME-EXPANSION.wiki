@@ -1,4 +1,4 @@
-| | | |
+
 |---|---|---|
 | [[Helmets]] | [[Platebodies]] | [[Platelegs]] |
 | [[Boots]] | [[Gloves]] | [[Capes]] |
